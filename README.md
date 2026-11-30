@@ -24,7 +24,7 @@ Run `npm ci`, `npm run build`, then `npm run preview`. Open http://127.0.0.1:417
 - Windows and Android software is developed; iOS and macOS are in development, as supplied by the project owner.
 - USB-C, Wi-Fi and Bluetooth LE are connection options. Wireless transfer requires corresponding firmware on compatible hardware.
 - Chamber illumination increases with finger insertion. A narrow, feathered glow is confined to the aperture and respects scene depth.
-- No national priority or clinical accuracy claim is made.
+- A qualified possibility of Russian priority for this combination of PPG estimates is displayed, with an explicit note that priority is unconfirmed. Related Russian non-invasive HbA1c projects exist. No verified priority or clinical accuracy is claimed.
 
 Russian is the default. The pause control affects both animations. Reduced-motion settings show a static completed demonstration. Rendering pauses off screen and in hidden tabs.
 
@@ -82,8 +82,8 @@ Vascular flow stays visible throughout the presentation. Stronger rose/blue movi
 
 ## Internal hardware and presentation refinements
 
-The enclosure cutaway now reveals a generic rear-bay battery and control board, clear of the finger chamber and optical paths. Hardware fades with the case inspection view and disappears when the exterior becomes opaque.
+The enclosure cutaway reveals a rear-bay battery and an ESP32-H2 Super Mini-style control board. The blue optical board beneath the finger follows the Waveshare AS7341 module. Component proportions and placement are adapted to this illustrative enclosure, with the finger chamber and optical paths kept clear. Hardware fades with the case inspection view and disappears when the exterior becomes opaque.
 
 Website demo channels share one 72 bpm pulse and 14 br/min respiratory clock while differing in amplitude and morphology; these remain explicitly illustrative samples. Platform cards include brand marks. The funding section addresses investors and grant funders. The footer tagline and decorative hero grid have been removed.
 
-The internal circuit illustration uses denser controller and power sections, additional connectors, routing and discrete components. It remains a generic packaging illustration, with the finger chamber and optical paths kept clear.
+The internal circuit illustration retains power circuitry, additional connectors, routing and discrete components around the two recognizable boards. It is a presentation model rather than a manufacturing layout. Board appearance references: [Waveshare AS7341](https://www.waveshare.com/as7341-spectral-color-sensor.htm) and [ESP32-H2 Super Mini](https://www.nznelectronics.co.nz/products/esp32-h2-supermini-dev-board).
