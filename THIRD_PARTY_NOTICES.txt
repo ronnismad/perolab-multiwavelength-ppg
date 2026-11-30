@@ -354,3 +354,17 @@ These are interface symbols, not product certification badges.
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+
+Anatomical right hand
+=====================
+Authored by Innerscene Corp (innerscene.com), derived from MakeHuman / MPFB CC0 body and rig assets.
+
+Source: https://www.innerscene.com/tools/library/3d-parts/posable-anatomical-right-hand-f6098b4f
+Original asset: hand-posable.glb
+License: CC0 1.0 Universal, public domain dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The original GLB declares: Free to use, modify and redistribute for any purpose; no credit or source disclosure required.
+
+Website adaptation: posed index finger and curled fingers, closed-mesh subdivision, coordinate and scale fitting, compressed wrist length, generated skin detail and nail material.
+The source GLB and build-hand.mjs are included to reproduce the adapted mesh.
