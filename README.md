@@ -24,6 +24,8 @@ Run `npm ci`, `npm run build`, then `npm run preview`. Open http://127.0.0.1:417
 - Windows and Android software is developed; iOS and macOS are in development, as supplied by the project owner.
 - USB-C, Wi-Fi and Bluetooth LE are connection options. Wireless transfer requires corresponding firmware on compatible hardware.
 - Chamber illumination increases with finger insertion. A narrow, feathered glow is confined to the aperture and respects scene depth.
+- A highlighted power card presents an estimated 100–250 mW during USB operation with Bluetooth off, dependent on illumination and excluding the connected computer or phone. This is an engineering estimate, not measured power or a novelty claim.
+- The owner-selected 200 mAh battery at 3.7 V corresponds to approximately 740 mWh and an ideal energy budget of 710–1,776 15-second recordings, or 59–148 days at 12 recordings per day, every two hours. The website rounds these to about 700–1,800 recordings and 60–150 days. These are theoretical per-charge estimates using the estimated device power and on-demand operation; power-conversion losses are excluded.
 - The origin label reads "Possibly the first of its kind in Russia." Related Russian non-invasive HbA1c projects exist; this wording expresses a possibility rather than verified priority. No clinical accuracy is claimed.
 
 Russian is the default. The pause control affects both animations. Reduced-motion settings show a static completed demonstration. Rendering pauses off screen and in hidden tabs.
