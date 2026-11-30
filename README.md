@@ -61,3 +61,9 @@ The hero highlights approximately 15 seconds for an initial pulse estimate. This
 The temporary box illustration has been removed. A quiet loading status remains until the first 3D frame renders. The hand shell uses one subdivision level, reducing its file from 5.7 MB to 1.1 MB while preserving the wire cage, vascular routes and fitting scale. Context restoration requests a fresh rendered frame.
 
 Phone and tablet layouts keep the hero preview below or beside the animation. Narrow software cards wrap into two columns, and the measurement popup, title and controls adapt to available width. These changes affect the website presentation only.
+
+## Hero panel and insertion interaction
+
+The reflective PPG explanation sits above the estimator in a shared right-hand column, or below the scene on phones. The estimator uses aligned metric labels, values, units and notes. The English headline uses “non-invasive”, and its contact button reads “Join the conversation”.
+
+The insertion slider directly controls finger travel. Moving it pauses the automatic presentation; releasing it at full insertion starts the optical recording and analysis demonstration. Replay restores autoplay. Reduced-motion users can move the slider manually and see a static completed result at full insertion. The control remains disabled until a 3D frame has rendered and during context loss.
