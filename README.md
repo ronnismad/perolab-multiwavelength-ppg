@@ -75,3 +75,7 @@ The headline, demonstration and right-hand panels use a shared responsive grid. 
 ## Translucent vascular illustration
 
 Soft directional highlights follow the existing arterial and venous routes without adding vessel geometry or draw calls. Arterial highlights travel toward the fingers; venous highlights return toward the wrist. The 2D reflective PPG card uses a profile derived from the same index-finger mesh, with a translucent lattice, vessels and separate scattering paths. Pause and reduced-motion settings apply to both illustrations.
+
+## Clearer blood-flow visualization
+
+Vascular flow stays visible throughout the presentation. Stronger rose/blue moving cores retain a soft translucent shoulder; the 2D cutaway uses several packets along each vessel, with continuous transport independent of the optical calculation phase. Manual pause and reduced motion still stop the animation.
