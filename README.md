@@ -1,6 +1,6 @@
 # Perolab Multiwavelength-PPG
 
-Russian-first research presentation with an English switch, animated 3D device, photographic finger surface, an interactive demonstration of the established Windows software layout, and pulse, breathing and HbA1c explanations.
+Russian-first research presentation with an English switch, animated 3D device, photographic hand surface, an interactive demonstration of the established Windows software layout, and pulse, breathing and HbA1c explanations.
 
 ## Local preview
 
@@ -11,7 +11,7 @@ Run `npm ci`, `npm run build`, then `npm run preview`. Open http://127.0.0.1:417
 ## Presentation
 
 - Black enclosure, circular finger chamber, four screws and a relief ITMO mark traced from the project asset.
-- A generated photographic finger image is mapped to a shaped 3D silhouette. Its diameter at contact is approximately 93% of the opening diameter.
+- A generated photographic hand is mapped to a shaped 3D silhouette. The index finger remains attached to a visible palm, thumb and curled neighbouring fingers. Its diameter at contact is approximately 93% of the opening diameter.
 - The illustrative software panel follows insertion, recording, feature analysis and example results. Its numbers are demonstration constants, not participant measurements.
 - Blood pressure is planned. Perolab's own AI model for HbA1c and blood pressure is under development.
 - HbA1c has a dedicated interactive tab with multi-channel signals and a clearly labelled illustrative estimate. No calculation formula is displayed.
