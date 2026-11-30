@@ -18,8 +18,8 @@ Run `npm ci`, `npm run build`, then `npm run preview`. Open http://127.0.0.1:417
 - XGBoost is presented as a candidate HbA1c architecture, with LightGBM and a simple baseline planned for comparison. No model superiority or accuracy claim is made.
 - The software demonstration follows the existing acquisition sidebar, result cards, six-channel display and measurement window. Sensor 1 shows three traces; Sensor 2 shows six. Its numbers are illustrative constants.
 - Windows and Android software is developed; iOS and macOS are in development, as supplied by the project owner.
-- USB, Wi-Fi and Bluetooth LE are connection options. Wireless transfer requires corresponding firmware on compatible hardware.
-- Chamber illumination increases with finger insertion. No additive glow is rendered over the finger or enclosure.
+- USB-C, Wi-Fi and Bluetooth LE are connection options. Wireless transfer requires corresponding firmware on compatible hardware.
+- Chamber illumination increases with finger insertion. A narrow, feathered glow is confined to the aperture and respects scene depth.
 - No national priority or clinical accuracy claim is made.
 
 Russian is the default. The pause control affects both animations. Reduced-motion settings show a static completed demonstration. Rendering pauses off screen and in hidden tabs.
