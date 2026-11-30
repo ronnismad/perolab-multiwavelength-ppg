@@ -53,3 +53,11 @@ A round emitter and square detector sit beneath the finger on the same side. Thr
 `node check-optics.mjs` checks same-side geometry, source/detector separation, curve endpoints, return direction, chamber bounds, and case restoration.
 
 Additional anatomical reference: [Texas Tech hand artery tables](https://anatomy.ttuhscep.edu/musculoskeletal_system/hand_tables.html).
+
+## Mobile and loading update
+
+The hero highlights approximately 15 seconds for an initial pulse estimate. This is separate from the illustrative animation and longer recording modes. The coordinated animation now plays at 1.2 times its previous speed, completing its loop in 20 seconds.
+
+The temporary box illustration has been removed. A quiet loading status remains until the first 3D frame renders. The hand shell uses one subdivision level, reducing its file from 5.7 MB to 1.1 MB while preserving the wire cage, vascular routes and fitting scale. Context restoration requests a fresh rendered frame.
+
+Phone and tablet layouts keep the hero preview below or beside the animation. Narrow software cards wrap into two columns, and the measurement popup, title and controls adapt to available width. These changes affect the website presentation only.
