@@ -24,7 +24,7 @@ Run `npm ci`, `npm run build`, then `npm run preview`. Open http://127.0.0.1:417
 - Windows and Android software is developed; iOS and macOS are in development, as supplied by the project owner.
 - USB-C, Wi-Fi and Bluetooth LE are connection options. Wireless transfer requires corresponding firmware on compatible hardware.
 - Chamber illumination increases with finger insertion. A narrow, feathered glow is confined to the aperture and respects scene depth.
-- A qualified possibility of Russian priority for this combination of PPG estimates is displayed, with an explicit note that priority is unconfirmed. Related Russian non-invasive HbA1c projects exist. No verified priority or clinical accuracy is claimed.
+- The origin label reads "Possibly the first of its kind in Russia." Related Russian non-invasive HbA1c projects exist; this wording expresses a possibility rather than verified priority. No clinical accuracy is claimed.
 
 Russian is the default. The pause control affects both animations. Reduced-motion settings show a static completed demonstration. Rendering pauses off screen and in hidden tabs.
 
