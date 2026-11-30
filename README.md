@@ -56,7 +56,7 @@ Additional anatomical reference: [Texas Tech hand artery tables](https://anatomy
 
 ## Mobile and loading update
 
-The hero highlights approximately 15 seconds for an initial pulse estimate. This is separate from the illustrative animation and longer recording modes. The coordinated animation now plays at 1.2 times its previous speed, completing its loop in 20 seconds.
+The hero highlights approximately 15 seconds for initial pulse, SpO2 and HbA1c estimates. This is separate from the illustrative animation and longer recording modes. The coordinated animation now plays at 1.2 times its previous speed, completing its loop in 20 seconds.
 
 The temporary box illustration has been removed. A quiet loading status remains until the first 3D frame renders. The hand shell uses one subdivision level, reducing its file from 5.7 MB to 1.1 MB while preserving the wire cage, vascular routes and fitting scale. Context restoration requests a fresh rendered frame.
 
@@ -67,3 +67,11 @@ Phone and tablet layouts keep the hero preview below or beside the animation. Na
 The reflective PPG explanation sits above the estimator in a shared right-hand column, or below the scene on phones. The estimator uses aligned metric labels, values, units and notes. The English headline uses “non-invasive”, and its contact button reads “Join the conversation”.
 
 The insertion slider directly controls finger travel. Moving it pauses the automatic presentation; releasing it at full insertion starts the optical recording and analysis demonstration. Replay restores autoplay. Reduced-motion users can move the slider manually and see a static completed result at full insertion. The control remains disabled until a 3D frame has rendered and during context loss.
+
+## Shared hero alignment
+
+The headline, demonstration and right-hand panels use a shared responsive grid. The scene caption, canvas, insertion control and rotate/pause controls share the same center line. The layout changes to two columns on smaller laptops and one column on tablets and phones.
+
+## Translucent vascular illustration
+
+Soft directional highlights follow the existing arterial and venous routes without adding vessel geometry or draw calls. Arterial highlights travel toward the fingers; venous highlights return toward the wrist. The 2D reflective PPG card uses a profile derived from the same index-finger mesh, with a translucent lattice, vessels and separate scattering paths. Pause and reduced-motion settings apply to both illustrations.
