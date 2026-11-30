@@ -1,6 +1,6 @@
 # Perolab Multiwavelength-PPG
 
-Russian-first research presentation with an English switch, animated 3D device, closed anatomical 3D hand, an interactive demonstration of the established Windows software layout, and pulse, breathing and HbA1c explanations.
+Russian-first research presentation with an English switch, animated 3D device, volumetric anatomical mesh hand, an interactive demonstration of the established Windows software layout, and pulse, breathing and HbA1c explanations.
 
 ## Local preview
 
@@ -11,7 +11,11 @@ Run `npm ci`, `npm run build`, then `npm run preview`. Open http://127.0.0.1:417
 ## Presentation
 
 - Black enclosure, circular finger chamber, four screws and a relief ITMO mark traced from the project asset.
-- A closed anatomical mesh gives the palm, wrist and all five fingers real volume at every viewing angle. The CC0 Innerscene / MakeHuman model is posed and smoothed offline with `node build-hand.mjs`; it has 50,912 triangles and no open or non-manifold edges. Skin detail is shaded on this solid geometry, with fitted nail decals. The index finger is approximately 93% of the opening diameter at contact. Model provenance is in `src/models/LICENSE-hand-cc0.txt`.
+- A closed anatomical mesh gives the palm, wrist and all five fingers real volume. A translucent surface and a coarser wire cage reveal an illustrative vessel network. Photographic skin and nail rendering are replaced by this scientific presentation.
+- The CC0 Innerscene / MakeHuman hand is posed with `node build-hand.mjs`. `node build-vasculature.mjs` generates anatomically guided vessel routes. These routes are an illustration fitted to a generic mesh, not registered anatomy, a patient scan, or a vascular simulation.
+- The depiction distinguishes paired digital arteries, superficial and deep palmar arterial arches, and a dorsal venous network with radial and ulnar outflow. Individual vascular anatomy varies.
+- The device fades to a technical mesh while recording and analysing. An illustrative source and detector share the same side of the finger; animated paths enter tissue and return to the detector. The black enclosure returns for the result. This 24-second presentation loop leaves extra time to view the cutaway, retaining the 2.6-second insertion and withdrawal.
+- The hand is centred in the opening, with a shallower insertion depth. `node check-hand-clearance.mjs` checks the actual mesh against both aperture faces at 101 positions across the stroke. The hand stays visible after withdrawal.
 - The illustrative software panel follows insertion, recording, feature analysis and example results. Its numbers are demonstration constants, not participant measurements.
 - Blood pressure is planned. Perolab's own AI model for HbA1c and blood pressure is under development.
 - HbA1c has a dedicated interactive tab with multi-channel signals and a clearly labelled illustrative estimate. No calculation formula is displayed.
@@ -31,3 +35,11 @@ The form opens an email draft addressed to a.denisova@metalab.ifmo.ru. No messag
 ## GitHub Pages
 
 The prepared GitHub upload contains a flat static site and `source-code.zip` with the editable project. Select Pages deployment from the `main` branch and its root directory. Relative asset paths support repository URLs. Original Sites identity and Git metadata are excluded.
+
+## Anatomy and optical illustration references
+
+The model shows selected structures and a schematic light path. It is not a clinical atlas or a ray-traced tissue simulation. Arterial and venous colours are diagram conventions. The device does not image a participant’s vessels.
+
+- [Hand volar arch arteries, NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK545377/): palmar arches and common/proper digital arterial branches.
+- [Selected veins of the upper limb, University of Arkansas for Medical Sciences](https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/vein-tables/selected-veins-of-the-upper-limb/): dorsal digital and metacarpal veins, dorsal network, cephalic and basilic outflow.
+- [Using Reflectometry for a PPG Waveform, Analog Devices](https://www.analog.com/en/resources/design-notes/using-reflectometry-for-a-ppg-waveform.html): reflective source/detector geometry and scattered-light signal.
