@@ -85,3 +85,5 @@ Vascular flow stays visible throughout the presentation. Stronger rose/blue movi
 The enclosure cutaway now reveals a generic rear-bay battery and control board, clear of the finger chamber and optical paths. Hardware fades with the case inspection view and disappears when the exterior becomes opaque.
 
 Website demo channels share one 72 bpm pulse and 14 br/min respiratory clock while differing in amplitude and morphology; these remain explicitly illustrative samples. Platform cards include brand marks. The funding section addresses investors and grant funders. The footer tagline and decorative hero grid have been removed.
+
+The internal circuit illustration uses denser controller and power sections, additional connectors, routing and discrete components. It remains a generic packaging illustration, with the finger chamber and optical paths kept clear.
