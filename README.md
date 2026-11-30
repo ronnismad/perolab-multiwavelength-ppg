@@ -79,3 +79,9 @@ Soft directional highlights follow the existing arterial and venous routes witho
 ## Clearer blood-flow visualization
 
 Vascular flow stays visible throughout the presentation. Stronger rose/blue moving cores retain a soft translucent shoulder; the 2D cutaway uses several packets along each vessel, with continuous transport independent of the optical calculation phase. Manual pause and reduced motion still stop the animation.
+
+## Internal hardware and presentation refinements
+
+The enclosure cutaway now reveals a generic rear-bay battery and control board, clear of the finger chamber and optical paths. Hardware fades with the case inspection view and disappears when the exterior becomes opaque.
+
+Website demo channels share one 72 bpm pulse and 14 br/min respiratory clock while differing in amplitude and morphology; these remain explicitly illustrative samples. Platform cards include brand marks. The funding section addresses investors and grant funders. The footer tagline and decorative hero grid have been removed.
