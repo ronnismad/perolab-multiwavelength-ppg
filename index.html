@@ -9,7 +9,7 @@
   <meta property="og:description" content="Исследуем возможности пульсовой волны. Приглашаем врачей к диалогу.">
   <meta property="og:image" content="./social.svg">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./main.css?v=0433278e20d4">
+  <link rel="stylesheet" href="./main.css?v=90d2f75dc875">
   <title>Perolab Multiwavelength-PPG · Свет становится данными</title>
 </head>
 <body>
@@ -32,6 +32,7 @@
       </div>
       <div class="device-stage" id="device-stage" role="img" aria-label="Чёрное устройство с рельефным логотипом ИТМО и круглым отверстием. Объёмная сетчатая рука с иллюстрацией сосудов вводит указательный палец в устройство. При расчётах виден принцип отражательной PPG." data-i18n-aria="deviceLabel">
         <svg class="device-fallback" id="device-fallback" viewBox="0 0 700 620" aria-hidden="true"><defs><linearGradient id="case" x2="1" y2="1"><stop stop-color="#111414"/><stop offset="1" stop-color="#131719"/></linearGradient><radialGradient id="glow"><stop stop-color="white" stop-opacity=".5"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient></defs><ellipse cx="360" cy="510" rx="240" ry="50" fill="#000" opacity=".4"/><ellipse cx="355" cy="360" rx="230" ry="180" fill="url(#glow)"/><path d="m140 240 235-125 210 142-212 150Z" fill="url(#case)" stroke="#606562"/><path d="m140 240 233 167v122L140 363Z" fill="#171b1b"/><path d="m373 407 212-150v120L373 529Z" fill="#0c1010"/><ellipse cx="477" cy="394" rx="36" ry="56" transform="rotate(34 477 394)" fill="#020606" stroke="#777e77" stroke-width="3"/><ellipse cx="477" cy="394" rx="31" ry="50" transform="rotate(34 477 394)" fill="none" stroke="#e9efea" stroke-width="2"/><text x="360" y="291" fill="#070909" font-size="64" font-weight="900" text-anchor="middle" transform="rotate(-29 360 291)">ИТМО</text><g fill="#090c0b" stroke="#777d77" stroke-width="3"><circle cx="183" cy="246" r="10"/><circle cx="376" cy="148" r="10"/><circle cx="530" cy="259" r="10"/><circle cx="372" cy="365" r="10"/></g></svg>
+        <div class="optical-labels" aria-hidden="true"><svg class="optical-leaders"><line class="source-leader"/><line class="detector-leader"/><circle class="source-point" r="2.5"/><circle class="detector-point" r="2.5"/></svg><span class="optical-part source-part" data-i18n="emitterLabel">Источник</span><span class="optical-part detector-part" data-i18n="detectorLabel">Детектор</span></div>
       </div>
       <aside class="software-overlay" aria-labelledby="monitor-title">
         <div class="monitor-topbar"><span class="monitor-brand">PPG Estimator</span><span class="demo-badge" data-i18n="demoBadge">Демо</span></div>
@@ -49,7 +50,21 @@
         <div class="monitor-footer"><p data-i18n="monitorNote">Пример интерфейса.<br>Условные значения.</p><button id="demo-replay" type="button" data-i18n="replay">Повторить</button></div>
       </aside>
       <div class="device-caption"><span class="light-icon" aria-hidden="true"></span><div><span data-i18n="lightTitle">Оптический сигнал. Анализ данных.</span><small data-i18n="lightDescription">Анатомическая схема и принцип отражательной PPG</small><div class="anatomy-legend"><span><i class="artery-key"></i><span data-i18n="arteryKey">Артерии</span></span><span><i class="vein-key"></i><span data-i18n="veinKey">Вены</span></span><span class="optical-key"><i></i><span data-i18n="opticalKey">Свет</span></span></div></div></div>
-      <div class="optical-caption"><strong data-i18n="opticalTitle">Отражательная PPG</strong><span data-i18n="opticalDescription">Источник и детектор рядом. Свет рассеивается в тканях и возвращается к детектору.</span><small data-i18n="anatomyNote">Иллюстрация, не визуализация сосудов пациента.</small></div>
+      <div class="optical-caption" data-active="false"><strong data-i18n="opticalTitle">Отражательная PPG</strong>
+        <svg class="ppg-detail" viewBox="0 0 320 152" role="img" aria-label="Увеличенная схема: источник и детектор находятся с одной стороны пальца. Свет рассеивается внутри тканей и возвращается к детектору." data-i18n-aria="opticalDetailLabel">
+          <defs><linearGradient id="ppg-tissue" x2="0" y2="1"><stop stop-color="#244c43" stop-opacity=".8"/><stop offset="1" stop-color="#17352e" stop-opacity=".35"/></linearGradient><marker id="ppg-in-arrow" markerWidth="6" markerHeight="6" refX="4.5" refY="3" orient="auto"><path d="m0 0 5 3-5 3Z" fill="#ffd28b"/></marker><marker id="ppg-return-arrow" markerWidth="6" markerHeight="6" refX="4.5" refY="3" orient="auto"><path d="m0 0 5 3-5 3Z" fill="#89dfee"/></marker></defs>
+          <path d="M20 103V65C20 15 300 15 300 65v38" fill="url(#ppg-tissue)" stroke="#74ac95" stroke-opacity=".4"/>
+          <path d="M24 103h272" stroke="#8bb8a2" stroke-opacity=".5"/>
+          <text x="160" y="23" text-anchor="middle" data-i18n="fingerTissue">Ткани пальца</text>
+          <path d="M74 57c21-9 30 8 46-1s24-7 38 0 26 2 37-4 28-5 45 1" fill="none" stroke="#cb7b81" stroke-width="2" stroke-opacity=".65"/>
+          <path d="M88 109C83 86 101 56 141 44" class="ppg-incoming ppg-flow" marker-end="url(#ppg-in-arrow)"/>
+          <path d="M156 44C199 39 229 72 232 109" class="ppg-returning ppg-flow" marker-end="url(#ppg-return-arrow)"/>
+          <path d="M143 46q-8 20 13 29m-7-29q20 10 31 5m-28-8q0-13 19-11" fill="none" stroke="#c4ddbd" stroke-width="1" stroke-opacity=".5" stroke-dasharray="2 4"/>
+          <circle class="ppg-scatter" cx="148" cy="46" r="9" fill="#d5edbd" fill-opacity=".13" stroke="#c4ddbd" stroke-opacity=".55" stroke-dasharray="2 4"/>
+          <rect x="74" y="111" width="27" height="12" rx="3" fill="#ffd28b" fill-opacity=".85"/><rect x="218" y="111" width="29" height="12" rx="2" fill="#377f96" stroke="#89dfee" stroke-width="1.5"/>
+          <text x="87" y="145" text-anchor="middle" class="ppg-source-text" data-i18n="emitterLabel">Источник</text><text x="232" y="145" text-anchor="middle" class="ppg-detector-text" data-i18n="detectorLabel">Детектор</text>
+        </svg>
+        <span class="optical-description" data-i18n="opticalDescription">Источник и детектор рядом. Свет рассеивается в тканях и возвращается к детектору.</span><small data-i18n="anatomyNote">Анатомическая иллюстрация, не данные пациента.</small></div>
       <div class="device-controls"><span data-i18n="dragHint">Потяни, чтобы рассмотреть</span><button id="motion-toggle" type="button" aria-pressed="true" aria-label="Приостановить анимацию" data-i18n-aria="pauseMotion"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="pause-icon" d="M7 5v10M13 5v10"/><path class="play-icon" d="m7 5 7 5-7 5Z"/></svg></button></div>
       <div class="hero-bottom"><span data-i18n="heroBottom">Многоволновая фотоплетизмография</span><div class="spectrum-line" aria-hidden="true"></div><span class="hero-prototype" data-i18n="prototype">Прототип PEROLAB</span></div>
     </section>
@@ -136,6 +151,6 @@
   <footer class="site-footer"><div class="footer-top"><div class="brand-group"><a class="brand" href="#" aria-label="Perolab Multiwavelength-PPG"><img src="./perolab-mark.svg" width="38" height="38" alt=""><span class="brand-name">Perolab<span class="brand-dot">.</span><small>Multiwavelength-PPG</small></span></a><span class="brand-divider" aria-hidden="true"></span><img class="itmo-mark" src="./itmo-mark.svg" width="76" height="22" alt="ITMO" aria-label="Университет ИТМО" data-i18n-aria="itmoLabel"></div><span data-i18n="footerTagline">Изучаем сигнал. Ищем смысл.</span><a href="#main" data-i18n="backToTop">Наверх</a></div><div class="footer-bottom"><p data-i18n="researchNote">Исследовательский прототип. Не предназначен для постановки диагноза или принятия медицинских решений. Оценки SpO₂ и HbA1c не прошли референсную валидацию.</p><span>© <span id="year">2026</span> Perolab</span></div></footer>
   <dialog id="feedback-dialog" aria-labelledby="feedback-title"><button class="dialog-close" type="button" aria-label="Закрыть" data-i18n-aria="close">×</button><form id="feedback-form"><p class="eyebrow" data-i18n="feedbackEyebrow">Ваша точка зрения важна</p><h2 id="feedback-title" data-i18n="feedbackTitle">Давайте обсудим.</h2><p class="form-intro" data-i18n="feedbackIntro">Можно задать вопрос, предложить сценарий использования или рассказать, что стоит проверить.</p><label for="feedback-name" data-i18n="nameLabel">Как к вам обращаться (необязательно)</label><input id="feedback-name" name="name" autocomplete="name" maxlength="120"><label for="feedback-message" data-i18n="messageLabel">Ваш вопрос или отзыв</label><textarea id="feedback-message" name="message" rows="4" required maxlength="4000"></textarea><p class="form-note" data-i18n="emailNote">Откроется ваша почтовая программа с черновиком письма на a.denisova@metalab.ifmo.ru. Сайт не сохраняет введённый текст.</p><div class="form-actions"><button class="button button-primary" type="submit" data-i18n="openEmail">Открыть письмо</button><button class="copy-button" type="button" id="copy-feedback" data-i18n="copyText">Скопировать текст</button></div><p id="form-status" role="status"></p></form></dialog>
   <noscript><p class="noscript-message">Для 3D-модели и переключения языка включите JavaScript. Вы можете написать нам: <a href="mailto:a.denisova@metalab.ifmo.ru">a.denisova@metalab.ifmo.ru</a>.</p></noscript>
-  <script type="module" src="./main.js?v=28cc8b9f5e03"></script>
+  <script type="module" src="./main.js?v=8301ef3eeac7"></script>
 </body>
 </html>

@@ -43,3 +43,13 @@ The model shows selected structures and a schematic light path. It is not a clin
 - [Hand volar arch arteries, NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK545377/): palmar arches and common/proper digital arterial branches.
 - [Selected veins of the upper limb, University of Arkansas for Medical Sciences](https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/vein-tables/selected-veins-of-the-upper-limb/): dorsal digital and metacarpal veins, dorsal network, cephalic and basilic outflow.
 - [Using Reflectometry for a PPG Waveform, Analog Devices](https://www.analog.com/en/resources/design-notes/using-reflectometry-for-a-ppg-waveform.html): reflective source/detector geometry and scattered-light signal.
+
+## Vessel and optical clarity update
+
+The vascular graph uses shared branch junctions and continuous curves, avoiding independent point snapping at skin folds. Major arterial supply and the superficial dorsal venous fan are separated by depth and translucency. Smaller branches taper and deeper structures are deliberately quieter. This remains an anatomically guided generic illustration.
+
+A round emitter and square detector sit beneath the finger on the same side. Three distinct scattered-light routes, directional markers, and warm/cyan moving packets distinguish outgoing and returning light. The colours indicate diagram direction rather than real LED wavelengths. Labels follow the components during rotation. An enlarged RU/EN cross-section shows the same principle. Its animation pauses with the scene and honours reduced-motion settings.
+
+`node check-optics.mjs` checks same-side geometry, source/detector separation, curve endpoints, return direction, chamber bounds, and case restoration.
+
+Additional anatomical reference: [Texas Tech hand artery tables](https://anatomy.ttuhscep.edu/musculoskeletal_system/hand_tables.html).
